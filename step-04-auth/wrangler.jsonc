@@ -1,0 +1,25 @@
+{
+  "name": "learn-mcp-step-04",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-10",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "NOTES",
+      "id": "82659aa5a2e940a9b63311dc07e4438c"
+    }
+  ],
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-04.zakheerali-mcp.workers.dev"
+  },
+  "d1_databases": [
+    {
+      "database_id": "8a24ad24-256b-4936-8830-f69ac5ce45a2",
+      "migrations_dir": "migrations",
+      "binding": "DB",
+      "database_name": "learn-mcp-step-04-auth"
+    }
+  ]
+}
