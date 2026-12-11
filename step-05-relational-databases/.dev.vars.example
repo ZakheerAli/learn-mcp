@@ -1,0 +1,2 @@
+BETTER_AUTH_SECRET=replace-with-a-new-random-secret
+DATABASE_URL=postgresql://your-role:your-password@your-neon-host/your-db?sslmode=verify-full
