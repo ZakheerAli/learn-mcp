@@ -1,0 +1,25 @@
+{
+  "name": "learn-mcp-step-06",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-11",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-06.zakheerali-mcp.workers.dev"
+  },
+  "d1_databases": [
+    {
+      "database_id": "7f308771-f92f-44b9-97ff-3e90d58f94a8",
+      "migrations_dir": "migrations",
+      "binding": "DB",
+      "database_name": "learn-mcp-step-06-auth"
+    }
+  ],
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "bf551996ff1b4c3cbbfebc87357fdbd4"
+    }
+  ]
+}
