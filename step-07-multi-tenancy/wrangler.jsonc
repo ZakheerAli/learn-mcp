@@ -1,0 +1,35 @@
+{
+  "name": "learn-mcp-step-07",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-13",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-07.zakheerali-mcp.workers.dev"
+  },
+  "d1_databases": [
+    {
+      "database_id": "4515ad7a-3a31-4bf7-bf94-e957e47b5fcd",
+      "migrations_dir": "migrations",
+      "binding": "DB",
+      "database_name": "learn-mcp-step-07-auth"
+    }
+  ],
+  "hyperdrive": [
+    {
+      "id": "a72ff45f4a4a4b3598364ef3871ea24b",
+      "binding": "HYPERDRIVE_SHARED"
+    },
+    {
+      "id": "cef042b9f8ce4be1a6fa008197bfdb36",
+      "binding": "HYPERDRIVE_ENTERPRISE"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "id": "24af386f2d0a49a8a2b876d61f815367",
+      "binding": "COMPANY_SETTINGS"
+    }
+  ]
+}
