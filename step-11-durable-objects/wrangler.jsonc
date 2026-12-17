@@ -1,0 +1,50 @@
+{
+  "name": "learn-mcp-step-11",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-17",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "vars": {
+    "BETTER_AUTH_URL": "https://learn-mcp-step-11.zakheerali-mcp.workers.dev"
+  },
+  "d1_databases": [
+    {
+      "database_id": "f7e3e338-5d47-491d-9d10-1fb05a5a5136",
+      "migrations_dir": "migrations",
+      "binding": "DB",
+      "database_name": "learn-mcp-step-11-auth"
+    }
+  ],
+  "hyperdrive": [
+    {
+      "id": "7f5bf5519d334549a19b20cda7b44652",
+      "binding": "HYPERDRIVE_SHARED"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "id": "08e62dbdd88a4055a1ea7dc152fa1cc6",
+      "binding": "COMPANY_SETTINGS"
+    }
+  ],
+  "ai": {
+    "binding": "AI"
+  },
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "USER_STATE",
+        "class_name": "UserState"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "UserState"
+      ]
+    }
+  ]
+}
