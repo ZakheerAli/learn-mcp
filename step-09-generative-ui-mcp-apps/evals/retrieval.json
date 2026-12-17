@@ -1,0 +1,92 @@
+[
+  {
+    "tier": "shared",
+    "question": "How much can I take off a first-time buyer's order without asking my supervisor?",
+    "expect": {
+      "document": "Sales Policy",
+      "line": 1
+    }
+  },
+  {
+    "tier": "shared",
+    "question": "Can someone bring back a sealed item three weeks later with proof of purchase?",
+    "expect": {
+      "document": "Sales Policy",
+      "line": 2
+    }
+  },
+  {
+    "tier": "shared",
+    "question": "Can a buyer who unboxed a faulty item return it?",
+    "expect": {
+      "document": "Sales Policy",
+      "line": 3
+    }
+  },
+  {
+    "tier": "shared",
+    "question": "When is a trade buyer's bill due after we issue it?",
+    "expect": {
+      "document": "Sales Policy",
+      "line": 4
+    }
+  },
+  {
+    "tier": "shared",
+    "question": "What paperwork and business contacts do buyers need to buy on account?",
+    "expect": {
+      "document": "Sales Policy",
+      "line": 5
+    }
+  },
+  {
+    "tier": "shared",
+    "question": "Who won the football World Cup in 1998?",
+    "expect": "abstain"
+  },
+  {
+    "tier": "enterprise",
+    "question": "What is the biggest price reduction I can offer a new buyer before my manager must sign off?",
+    "expect": {
+      "document": "Sales Policy",
+      "line": 1
+    }
+  },
+  {
+    "tier": "enterprise",
+    "question": "What is the deadline for a refund on a purchase that is still sealed?",
+    "expect": {
+      "document": "Sales Policy",
+      "line": 2
+    }
+  },
+  {
+    "tier": "enterprise",
+    "question": "What exception lets a customer send back merchandise after unpacking it?",
+    "expect": {
+      "document": "Sales Policy",
+      "line": 3
+    }
+  },
+  {
+    "tier": "enterprise",
+    "question": "How long do established account buyers have to settle an invoice?",
+    "expect": {
+      "document": "Sales Policy",
+      "line": 4
+    }
+  },
+  {
+    "tier": "enterprise",
+    "question": "What must a business provide to open an account and pay later?",
+    "expect": {
+      "document": "Sales Policy",
+      "line": 5
+    }
+  },
+  {
+    "tier": "enterprise",
+    "question": "How many rings does the planet Saturn have?",
+    "expect": "abstain"
+  }
+]
